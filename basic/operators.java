@@ -48,14 +48,18 @@ public class operators {
  /*y*/ 
         System.out.println(true && true);
         System.out.println(true && false);
-        System.out.println(false && true);
-        System.out.println(false && false);
-         System.out.println(5<10 && 10>5);
+        boolean leftFalse = false;
+        boolean rightTrue = true;
+        System.out.println(leftFalse && rightTrue);
+        System.out.println(5 < 10 && 10 > 5);
 
     /*o*/
-        System.out.println(true || true);
-        System.out.println(true || false);
-        System.out.println(false || true);
+        boolean leftFalse2 = false;
+        boolean rightTrue2 = true;
+        System.out.println(leftFalse2 || rightTrue2);   
+        boolean leftTrue4 = true;  
+        System.out.println(a > b || b > a);
+        System.out.println(leftTrue4 || false);
         System.out.println(false || false);
 /*not*/
          System.out.println(!(5<10));
