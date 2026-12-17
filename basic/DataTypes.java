@@ -1,12 +1,24 @@
 package basic;
-public class DataTypes {
-   /* Data Types primitive */
 
-int age = 26; // Integer
-double height = 1.72; // Double
-boolean isStudent = true; // Boolean
-char grade = 'A'; // Character 
+public class DataTypes {
+    /* Primitive data types */
+    public static void main(String[] args) {
+        int age = 26;
+        System.out.println("Age: " + age);
+
+        double height = 1.72;
+        System.out.println("Height: " + height);
+
+        boolean isStudent = true;
+        System.out.println("Is Student: " + isStudent);
+
+        char grade = 'A';
+        System.out.println("Grade: " + grade);
+    }
 }
+
+
+
 
 
 

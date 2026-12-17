@@ -1,5 +1,5 @@
 package ExerciciesBasic;
-public class Exercicies {
+public class ExerciciesVarAndConstans {
     /*crea una variable para almacenar tu nombre */
     String name = "Jaguar EW";
     /*crea una variable para almacenar tu edad */
